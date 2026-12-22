@@ -72,7 +72,7 @@ every 4s); and a ledger page to publish/revoke signals, look up a tier, verify t
 (acting as governance) uphold an appeal. It talks to `mulenet/api.py` over HTTP — start the API
 first (`make serve`), then `cd console && npm install && npm run dev`. `.env.example` shows the two
 env vars it reads (`VITE_API_URL`, `VITE_BANK_KEY`); the acting bank can also be switched live from
-the console's sidebar to demo multiple banks' perspectives in one run.
+the console's sidebar to demo multiple banks perspectives in one run.
 
 ## External validation on real data: IBM AMLworld
 Everything above is validated on our own simulator. `HI-Small_Trans.csv` from IBM's AMLworld
