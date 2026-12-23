@@ -57,7 +57,7 @@ rate-limiting, and event emission for the audit trail.
 `binaries.soliditylang.org`, which this sandboxed environment couldn't reach. `chain/scripts/offline-compile.js`
 compiles the same contract with the `solc` npm package instead (fully local, no network needed) and
 writes Hardhat-format artifacts directly; `npm test` and `npm run deploy:local` both call it first.
-If your machine can reach the usual solc download, `npx hardhat compile` works normally too — the
+If your machine can reach the usual solc download, `npx hardhat compile` works normally too the
 offline path is a workaround for this sandbox, not a requirement of the contract itself.
 
 Deploying to a real testnet (Sepolia, Polygon Amoy, etc.) needs an RPC URL and a funded wallet in
