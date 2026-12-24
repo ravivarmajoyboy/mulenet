@@ -132,12 +132,12 @@ not this kind of drift.
   single worker, and the case queue is capped at 200 entries).
 - The console's CORS policy (`allow_origins=["*"]`) is demo-only.
 - The AMLworld validation trains fresh on that dataset (not the synthetic-trained model applied
-  zero-shot) — that's a deliberate, more defensible choice (see that section), not a transfer-
+  zero-shot) that's a deliberate, more defensible choice (see that section), not a transfer-
   learning result. Its calibration-drift gap is unresolved; don't quote the FPR-budget numbers
   without the actual-FPR column next to them.
 
 ## Roadmap
-1. Ledger-poisoning red team: malicious bank publishes false signals -> measure wrongful-hold rate vs corroboration threshold / rate limit.
+1. Ledger poisoning red team: malicious bank publishes false signals -> measure wrongful-hold rate vs corroboration threshold / rate limit.
 2. A trained GNN (GCN/GraphSAGE) over payment paths, benchmarked against the current PPR propagation on the `combined` attack.
 3. Longer windows / account-history features for throttled (>24h) laundering.
 4. Kafka/Redis Streams ingestion, Redis feature store, Postgres case + audit store (replacing the in-process demo state).
