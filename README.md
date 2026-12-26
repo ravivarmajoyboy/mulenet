@@ -137,7 +137,7 @@ not this kind of drift.
   without the actual-FPR column next to them.
 
 ## Roadmap
-1. Ledger poisoning red team: malicious bank publishes false signals -> measure wrongful-hold rate vs corroboration threshold / rate limit.
+1. Ledger poisoning red team: malicious bank publishes false signals -> measure wrongfulhold rate vs corroboration threshold / rate limit.
 2. A trained GNN (GCN/GraphSAGE) over payment paths, benchmarked against the current PPR propagation on the `combined` attack.
 3. Longer windows / account-history features for throttled (>24h) laundering.
 4. Kafka/Redis Streams ingestion, Redis feature store, Postgres case + audit store (replacing the in-process demo state).
