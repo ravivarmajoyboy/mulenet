@@ -117,7 +117,7 @@ not this kind of drift.
   hardened+graph), not expected production accuracy. Do not present absolute recall as a real-world claim.
 - The held-out `combined` attack still evades ~10% of victim payments even with the graph signal.
 - The graph signal is Personalized PageRank over recent edges, not a trained GNN (no `torch`
-  dependency, deliberately — see the note in `mulenet/graph.py`). It's the right tool for
+  dependency, deliberately see the note in `mulenet/graph.py`). It's the right tool for
   guilt-by-association from *known* ledger signals; it does not learn new structural patterns the
   way a trained GCN/GraphSAGE model would. Framed honestly to judges as "graph propagation", not
   "we trained a graph neural network."
