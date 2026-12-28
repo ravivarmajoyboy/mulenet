@@ -127,7 +127,7 @@ not this kind of drift.
   governance must be designed, not assumed.
 - The Solidity contract's bank enrolment and governance address are owner-controlled single keys —
   fine for a demo, not for production (see the contract's NatSpec for what a real deployment needs).
-- Reason codes are rule-derived, not SHAP. No NPCI integration yet (access details unconfirmed).
+- Reason codes are rule derived, not SHAP. No NPCI integration yet (access details unconfirmed).
 - API demo keys are static; feature store, ledger, and case queue are in-process (no persistence,
   single worker, and the case queue is capped at 200 entries).
 - The console's CORS policy (`allow_origins=["*"]`) is demo-only.
