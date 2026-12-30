@@ -18,7 +18,7 @@ cd console && npm install && npm run dev   # analyst console on :5173 (needs the
 ## Layout
 | path | what |
 |---|---|
-| `mulenet/ledger.py` | Ed25519-signed, hash-chained ledger (Python reference impl). 1 bank = SOFT (step-up); >=2 distinct banks = HARD (hold). TTL, self-revoke, governance appeal, per-bank rate limit, tamper detection. |
+| `mulenet/ledger.py` | Ed25519-signed, hash-chained ledger (Python reference impl). 1 bank = SOFT (step-up); >=2 distinct banks = HARD (hold). TTL, self-revoke, governance appeal, per bank rate limit, tamper detection. |
 | `mulenet/features.py` | Online feature store (10m/1h/24h windows, pass-through, fan-in, device sharing, ledger tiers, graph signal). Same code trains and serves; tested for no look-ahead. |
 | `mulenet/graph.py` | **Graph-propagation signal.** Personalized-PageRank diffusion of ledger-flagged risk through the recent payment graph (APPNP-style: propagate, don't train an end-to-end net). Catches mules with no suspicious features of their own that are one hop from a known-bad account. Causal — only ever sees edges and signals that existed at the time. |
 | `mulenet/sim.py` | Multi-bank traffic + mule rings + 5 evasion profiles + benign hard negatives (merchants, collections, pay-on-behalf forwarders, family devices, new customers). |
