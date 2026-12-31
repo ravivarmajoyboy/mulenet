@@ -121,7 +121,7 @@ not this kind of drift.
   guilt-by-association from *known* ledger signals; it does not learn new structural patterns the
   way a trained GCN/GraphSAGE model would. Framed honestly to judges as "graph propagation", not
   "we trained a graph neural network."
-- Blinding uses a shared epoch key (Python) / no blinding scheme at all yet on-chain (Solidity —
+- Blinding uses a shared epoch key (Python) / no blinding scheme at all yet on-chain (Solidity 
   the demo passes `keccak256` of the raw ID for simplicity). Production needs an OPRF/PSI service
   on both sides. Hashed identifiers are still personal data under the DPDP Act: consent and
   governance must be designed, not assumed.
