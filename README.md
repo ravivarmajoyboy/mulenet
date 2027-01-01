@@ -1,4 +1,4 @@
-# MULENET — cross-bank mule-account intelligence (PS1 Real-Time Payments)
+# MULENET — cross-bank mule-account intelligence (Real-Time Payments)
 
 Banks share **keyed-hash** risk signals on a signed, hash-chained ledger. A streaming scorer fuses
 those signals with behavioural + graph-propagation features and returns ALLOW / STEP_UP / HOLD per
