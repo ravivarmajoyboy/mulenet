@@ -141,6 +141,6 @@ not this kind of drift.
 2. A trained GNN (GCN/GraphSAGE) over payment paths, benchmarked against the current PPR propagation on the `combined` attack.
 3. Longer windows / account-history features for throttled (>24h) laundering.
 4. Kafka/Redis Streams ingestion, Redis feature store, Postgres case + audit store (replacing the in-process demo state).
-5. OPRF-based blinding on both the Python and Solidity sides; real testnet deployment.
+5. OPRF based blinding on both the Python and Solidity sides; real testnet deployment.
 6. Wire the console's case queue to persistent storage so it survives an API restart.
 7. Close the AMLworld calibration-drift gap: recalibrate on a slice closer to serving time (e.g. a rolling window) instead of a single fixed calibration split, and see how much of the 3-9x FPR overshoot that alone removes.
